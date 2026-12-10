@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>옹기종기 새마을 - 무료 앱 다운로드 &amp; 웹 바로 플레이</title>
+<meta name="description" content="아기 새들과 도란도란 대화하고 수프·화덕빵·눈꽃빙수를 만드는 수채화 힐링 마을 타이쿤! 광고·과금 없이 안드로이드 APK 설치 또는 아이폰·PC 웹에서 바로 플레이하세요.">
+
+<!-- 카카오톡 / 문자 / SNS 링크 공유 시 예쁜 수채화 미리보기 카드 (Open Graph) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="옹기종기 새마을">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://somsonpops.github.io/onggi-birdvillage/">
+<meta property="og:title" content="🏡 옹기종기 새마을 - 무료 앱 설치 &amp; 웹 바로 플레이">
+<meta property="og:description" content="수채화 숲속 아기 새들과 요리하고 대화하는 무광고 힐링 타이쿤! 안드로이드·폴더폰 앱 다운로드 및 아이폰·PC 즉시 플레이">
+<meta property="og:image" content="https://somsonpops.github.io/onggi-birdvillage/og-image.jpg">
+<meta property="og:image:secure_url" content="https://somsonpops.github.io/onggi-birdvillage/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🏡 옹기종기 새마을 - 무료 앱 설치 &amp; 웹 바로 플레이">
+<meta name="twitter:description" content="수채화 숲속 아기 새들과 요리하고 대화하는 무광고 힐링 타이쿤!">
+<meta name="twitter:image" content="https://somsonpops.github.io/onggi-birdvillage/og-image.jpg">
+
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<meta name="theme-color" content="#7ea95e">
+
+<style>
+  @font-face {
+    font-family: 'Jua';
+    src: url('./fonts/Jua-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    min-height: 100%;
+    font-family: 'Jua', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(255, 249, 214, 0.72) 0%, rgba(203, 224, 172, 0) 64%),
+      linear-gradient(180deg, #dcebc3 0%, #c6dca6 48%, #e4d4b4 100%);
+    color: #4a3423;
+    line-height: 1.48;
+  }
+  .wrap {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px 15px 46px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* 메인 수채화 오두막 히어로 카드 */
+  .hero-card {
+    position: relative;
+    background: linear-gradient(180deg, #fffdf6 0%, #f5ead2 100%);
+    border: 3.5px solid #684d39;
+    border-radius: 26px;
+    padding: 24px 18px 20px;
+    text-align: center;
+    box-shadow: 0 12px 26px rgba(54, 38, 22, 0.22), inset 0 2px 0 #ffffff, inset 0 0 0 3px #efe2c6;
+  }
+  .badge-top {
+    display: inline-block;
+    background: linear-gradient(180deg, #9ec77c 0%, #6e994e 100%);
+    color: #fffef6;
+    border: 2px solid #486930;
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+    box-shadow: 0 2px 0 #395524;
+    margin-bottom: 13px;
+    text-shadow: 0 1px 0 rgba(36, 58, 20, 0.75);
+  }
+  .app-icon-wrap {
+    width: 118px;
+    height: 118px;
+    margin: 0 auto 12px;
+    border-radius: 28px;
+    padding: 4px;
+    background: linear-gradient(180deg, #b68a5c 0%, #684d39 100%);
+    box-shadow: 0 8px 18px rgba(62, 42, 22, 0.28);
+  }
+  .app-icon {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    display: block;
+    object-fit: cover;
+    background: #f5edd9;
+  }
+  h1 {
+    font-size: 31px;
+    color: #4f3a2b;
+    letter-spacing: 0.6px;
+    text-shadow: 0 2px 0 #ffffff;
+    margin-bottom: 6px;
+  }
+  .sub {
+    font-size: 15px;
+    color: #6f5540;
+    margin-bottom: 14px;
+    word-break: keep-all;
+  }
+
+  /* 새 친구 태그 칩 */
+  .bird-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .chip {
+    background: #f4ebd8;
+    border: 1.6px solid #cbb694;
+    border-radius: 999px;
+    padding: 3.5px 10px;
+    font-size: 12.5px;
+    color: #5a4230;
+  }
+
+  /* 카톡 인앱 브라우저 & 아이폰 안내 배너 */
+  .notice-banner {
+    display: none;
+    background: #fff7d4;
+    border: 2px dashed #c88d2e;
+    border-radius: 15px;
+    padding: 10px 12px;
+    margin-bottom: 13px;
+    font-size: 13.5px;
+    color: #5c3b0e;
+    text-align: left;
+    word-break: keep-all;
+  }
+  .notice-banner.show { display: block; }
+  .notice-banner b { color: #b84314; }
+
+  /* 다운로드 & 웹 플레이 버튼 */
+  .cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .btn-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    text-decoration: none;
+    border-radius: 18px;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 19px;
+    cursor: pointer;
+    transition: transform 0.08s;
+    border: 3px solid #432f20;
+  }
+  .btn-main:active { transform: translateY(3px); }
+
+  .btn-apk {
+    background: linear-gradient(180deg, #98c674 0%, #6d9c4b 54%, #568237 100%);
+    color: #fffef7;
+    box-shadow: 0 5px 0 #385721, 0 10px 18px rgba(48, 72, 28, 0.25), inset 0 2px 0 rgba(255,255,255,0.42);
+    text-shadow: 0 2px 0 #2e491a;
+  }
+  .btn-apk .ver {
+    font-size: 12px;
+    background: rgba(34, 58, 16, 0.35);
+    padding: 2px 8px;
+    border-radius: 8px;
+  }
+
+  .btn-web {
+    background: linear-gradient(180deg, #ffe384 0%, #f1b844 55%, #dc9b28 100%);
+    color: #432a10;
+    box-shadow: 0 5px 0 #8a5b14, 0 8px 16px rgba(84, 54, 14, 0.20), inset 0 2px 0 rgba(255,255,255,0.62);
+    text-shadow: 0 1px 0 rgba(255, 250, 230, 0.8);
+    font-size: 17.5px;
+    padding: 13px 16px;
+  }
+
+  .meta-row {
+    margin-top: 12px;
+    font-size: 12.5px;
+    color: #775d47;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  /* 섹션 카드 공통 */
+  .wood-box {
+    background: linear-gradient(180deg, #fffdf7 0%, #f5ebd4 100%);
+    border: 3px solid #684d39;
+    border-radius: 22px;
+    padding: 17px 15px;
+    box-shadow: 0 8px 18px rgba(54, 38, 22, 0.16), inset 0 1.5px 0 #ffffff;
+  }
+  .sec-title {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 18px;
+    color: #4f3a2b;
+    margin-bottom: 11px;
+    padding-bottom: 7px;
+    border-bottom: 2px dashed #d3be9c;
+  }
+
+  /* 게임 매력 포인트 4칸 */
+  .feat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .feat-item {
+    background: #faf3e3;
+    border: 1.8px solid #d5c1a0;
+    border-radius: 15px;
+    padding: 11px 10px;
+  }
+  .feat-ico { font-size: 22px; margin-bottom: 3px; }
+  .feat-t { font-size: 14.5px; color: #4b3524; margin-bottom: 2px; }
+  .feat-d { font-size: 12px; color: #745b46; word-break: keep-all; line-height: 1.35; }
+
+  /* 3단계 친절 설치 가이드 */
+  .step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #faf3e3;
+    border: 1.8px solid #d5c1a0;
+    border-radius: 15px;
+    padding: 10px 11px;
+  }
+  .step-num {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #6c994c;
+    color: #fffdf5;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 0 #3f6027;
+    margin-top: 1px;
+  }
+  .step-txt {
+    font-size: 13.5px;
+    color: #4f3a2b;
+    word-break: keep-all;
+  }
+  .step-txt span {
+    display: block;
+    font-size: 12px;
+    color: #7b604a;
+    margin-top: 2px;
+  }
+
+  .family-tip {
+    margin-top: 10px;
+    background: #eef7e3;
+    border: 1.8px solid #9ec07e;
+    border-radius: 14px;
+    padding: 10px 11px;
+    font-size: 12.5px;
+    color: #32541c;
+    word-break: keep-all;
+  }
+
+  /* 공유 바 */
+  .share-row {
+    display: flex;
+    gap: 8px;
+  }
+  .btn-sub {
+    flex: 1;
+    border: 2.5px solid #684d39;
+    border-radius: 15px;
+    padding: 11px 10px;
+    font-family: inherit;
+    font-size: 14.5px;
+    cursor: pointer;
+    background: linear-gradient(180deg, #fffdf8 0%, #eadbc0 100%);
+    color: #4f3a2b;
+    box-shadow: 0 3px 0 #684d39;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+  .btn-sub:active { transform: translateY(2px); box-shadow: 0 1px 0 #684d39; }
+  .btn-sub.kakao-tone {
+    background: linear-gradient(180deg, #fff275 0%, #fee500 100%);
+    color: #3c1e1e;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #6d5540;
+    padding-top: 4px;
+  }
+
+  /* 토스트 알림 */
+  #toast {
+    position: fixed;
+    left: 50%;
+    bottom: 26px;
+    transform: translateX(-50%) translateY(16px);
+    background: rgba(68, 48, 33, 0.95);
+    color: #fff9ec;
+    border: 2px solid #d7c09e;
+    border-radius: 999px;
+    padding: 9px 18px;
+    font-size: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 100;
+    white-space: nowrap;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+  }
+  #toast.on {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <section class="hero-card">
+    <div class="badge-top">100% 무광고 · 오프라인 · 힐링 수채화 마을</div>
+    <div class="app-icon-wrap">
+      <img class="app-icon" src="./icon.png" alt="옹기종기 새마을 아이콘">
+    </div>
+    <h1>옹기종기 새마을</h1>
+    <p class="sub">아기 새들과 도란도란 이야기를 나누고<br>따끈한 수프·화덕빵·눈꽃빙수를 만드는 동화책 마을 타이쿤</p>
+
+    <div class="bird-chips">
+      <span class="chip">🐣 오목눈이 셰프</span>
+      <span class="chip">🌾 농부 참새</span>
+      <span class="chip">📮 우체부 비둘기</span>
+      <span class="chip">🍧 바리스타 울새</span>
+      <span class="chip">🎵 카나리아 음악회</span>
+    </div>
+
+    <!-- 카카오톡 인앱 브라우저 안내 -->
+    <div id="inapp-notice" class="notice-banner">
+      💡 <b>카카오톡 안에서 열렸어요!</b><br>
+      아래 초록색 다운로드 버튼을 누르면 자동으로 외부 브라우저(크롬)로 열리며 안전하게 설치 파일을 받아 줍니다.
+    </div>
+
+    <!-- 아이폰/아이패드 사용자 안내 -->
+    <div id="ios-notice" class="notice-banner">
+      🍎 <b>아이폰 · 아이패드에서 접속하셨네요!</b><br>
+      아이폰에서는 설치 파일 없이 아래 <b>[설치 없이 웹에서 바로 플레이하기]</b>를 누르시면 모든 기능을 똑같이 즐기실 수 있어요! (Safari 공유 버튼 → <b>홈 화면에 추가</b> 추천)
+    </div>
+
+    <div class="cta-group">
+      <a id="btn-download" class="btn-main btn-apk" href="./onggi-birdvillage-v2.apk" download="옹기종기_새마을.apk">
+        <span>📲 안드로이드 앱 다운로드</span>
+        <span class="ver">v2.1 APK</span>
+      </a>
+
+      <a id="btn-play-web" class="btn-main btn-web" href="./play/">
+        <span>🎮 설치 없이 웹에서 바로 플레이하기</span>
+      </a>
+    </div>
+
+    <div class="meta-row">
+      <span>📦 용량 약 11MB</span>
+      <span>·</span>
+      <span>📱 스마트폰 · 마이브 폴더폰 · 가로/세로 지원</span>
+      <span>·</span>
+      <span>🔒 개인정보 수집 없음</span>
+    </div>
+  </section>
+
+  <!-- 친구/가족 공유 버튼 -->
+  <div class="share-row">
+    <button type="button" class="btn-sub kakao-tone" id="btn-share">📤 가족·친구에게 공유하기</button>
+    <button type="button" class="btn-sub" id="btn-copy">🔗 다운로드 주소 복사</button>
+  </div>
+
+  <!-- 게임 소개 -->
+  <section class="wood-box">
+    <div class="sec-title">🌿 어떤 게임인가요?</div>
+    <div class="feat-grid">
+      <div class="feat-item">
+        <div class="feat-ico">🍲</div>
+        <div class="feat-t">숲속 공방 &amp; 카페</div>
+        <div class="feat-d">통나무 수프 솥, 도토리 화덕 빵집, 이슬 찻집에서 맛있는 요리를 만들어요.</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-ico">🧬</div>
+        <div class="feat-t">씨앗 품종개량 농장</div>
+        <div class="feat-d">밀·당근·해바라기·산딸기 씨앗을 개량해 수확 속도를 단축하고 황금 작물을 키워요.</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-ico">💬</div>
+        <div class="feat-t">아기 새 대화 &amp; 옷장</div>
+        <div class="feat-d">걸어 다니는 새 친구들을 터치해 대화하고 귀여운 꽃화관·모자를 꾸며 줘요.</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-ico">📱</div>
+        <div class="feat-t">폴더폰 · 가로/세로 완비</div>
+        <div class="feat-d">터치 자동 확대와 마이브2 물리 키패드, 가로/세로 화면 전환을 모두 지원해요.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 친절한 3단계 설치 안내 -->
+  <section class="wood-box">
+    <div class="sec-title">📖 안드로이드 1분 설치 방법</div>
+    <div class="step-list">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-txt">
+          초록색 <b>[안드로이드 앱 다운로드]</b> 버튼을 누릅니다.
+          <span>"유해한 파일일 수 있음" 안내가 뜨면 플레이스토어 외 직접 배포 앱에 뜨는 기본 알림이니 안심하고 <b>[무시하고 다운로드]</b>를 눌러 주세요.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-txt">
+          다운로드 완료 알림(또는 <b>내 파일 → 다운로드</b> 폴더)에서 <b>옹기종기_새마을.apk</b>를 누릅니다.
+          <span>처음 설치 시 "출처를 알 수 없는 앱 허용" 창이 뜨면 <b>[설정 → 이 출처 허용 ON]</b>을 켜 주세요.</span>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-txt">
+          <b>[설치]</b>를 누르면 완료! 바탕화면의 <b>옹기종기 새마을</b> 아이콘으로 언제든 인터넷 없이도 즐길 수 있어요.
+          <span>추후 새 버전 업데이트 시에도 기존 마을 저장 데이터는 그대로 유지됩니다.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="family-tip">
+      👨‍👩‍👧 <b>자녀 스마트폰(구글 패밀리 링크) 설치 팁</b><br>
+      자녀 폰에서 "출처를 알 수 없는 앱" 설치가 잠겨 있다면, 부모님 폰의 <b>Google 패밀리 링크 앱 → 자녀 선택 → 기기 설정 → 알 수 없는 앱 설치 허용</b>을 잠시 켜 주시면 바로 설치됩니다!
+    </div>
+  </section>
+
+  <footer class="footer">
+    Dad Studio · 아이와 가족을 위해 만든 무광고 힐링 수채화 게임 🐦🌿
+  </footer>
+</div>
+
+<div id="toast">주소가 복사되었어요!</div>
+
+<script>
+(function(){
+  var ua = navigator.userAgent || "";
+  var isKakao = /KAKAOTALK/i.test(ua);
+  var isInApp = /KAKAOTALK|Instagram|NAVER|Line\/|FBAN|FBAV/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  var inappNotice = document.getElementById("inapp-notice");
+  var iosNotice = document.getElementById("ios-notice");
+  var btnDownload = document.getElementById("btn-download");
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("on"); }, 2300);
+  }
+
+  if (isIOS) {
+    iosNotice.classList.add("show");
+  } else if (isInApp) {
+    inappNotice.classList.add("show");
+  }
+
+  var apkDirectUrl = new URL("./onggi-birdvillage-v2.apk", location.href).href;
+
+  btnDownload.addEventListener("click", function(e){
+    if (isIOS) {
+      e.preventDefault();
+      showToast("아이폰에서는 아래 노란색 [웹에서 바로 플레이]를 이용해 주세요!");
+      return;
+    }
+    // 카카오톡 인앱 브라우저에서는 외부 브라우저(크롬)로 자동 전환하여 APK 다운로드 차단 완벽 우회
+    if (isKakao) {
+      e.preventDefault();
+      var targetPage = location.origin + location.pathname + "?dl=1";
+      location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(targetPage);
+      return;
+    }
+    showToast("다운로드를 시작합니다! 상단 알림창을 확인해 주세요.");
+  });
+
+  // 외부 브라우저로 탈출 직후(?dl=1) 자동으로 APK 다운로드 실행
+  if (location.search.indexOf("dl=1") !== -1 && !isKakao && !isIOS) {
+    history.replaceState(null, "", location.pathname);
+    setTimeout(function(){
+      var a = document.createElement("a");
+      a.href = apkDirectUrl;
+      a.setAttribute("download", "옹기종기_새마을.apk");
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showToast("옹기종기_새마을.apk 다운로드를 시작했어요!");
+    }, 350);
+  }
+
+  var shareUrl = location.origin + location.pathname;
+  document.getElementById("btn-share").addEventListener("click", function(){
+    if (navigator.share) {
+      navigator.share({
+        title: "옹기종기 새마을 - 무료 앱 다운로드 & 웹 플레이",
+        text: "아기 새들과 도란도란 요리하고 대화하는 수채화 힐링 타이쿤 <옹기종기 새마을> 같이 해봐요!",
+        url: shareUrl
+      }).catch(function(){});
+    } else {
+      copyText(shareUrl);
+    }
+  });
+
+  document.getElementById("btn-copy").addEventListener("click", function(){
+    copyText(shareUrl);
+  });
+
+  function copyText(txt){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function(){
+        showToast("다운로드 주소가 복사되었어요! 카톡에 붙여넣기 하세요.");
+      }).catch(function(){ fallbackCopy(txt); });
+    } else {
+      fallbackCopy(txt);
+    }
+  }
+
+  function fallbackCopy(txt){
+    var ta = document.createElement("textarea");
+    ta.value = txt;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch(err) {}
+    document.body.removeChild(ta);
+    showToast("다운로드 주소가 복사되었어요! 카톡에 붙여넣기 하세요.");
+  }
+})();
+</script>
+</body>
+</html>
